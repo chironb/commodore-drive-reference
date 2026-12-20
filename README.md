@@ -14,21 +14,25 @@ It does not contain Commodore's ROM code. Routines are named by their address an
 ## Contents
 
 **[Part 1: The basics](docs/part1-basics.md)**
+
 1. [About this document](docs/part1-basics.md#1-about-this-document): who it is for, and how sure each statement is
 2. [Words used](docs/part1-basics.md#2-words-used)
 3. [The drive families at a glance](docs/part1-basics.md#3-the-drive-families-at-a-glance)
 
 **[Part 2: The buses](docs/part2-buses.md)**
+
 4. [IEC serial, as drives really behave](docs/part2-buses.md#4-iec-serial-as-drives-really-behave)
 5. [IEEE-488, as drives really behave](docs/part2-buses.md#5-ieee-488-as-drives-really-behave): including the quirks of real drives and of the ZoomFloppy
 6. [Talking to the DOS](docs/part2-buses.md#6-talking-to-the-dos): commands, memory access and its traps, how long to wait
 
 **[Part 3: The drives one by one](docs/part3-drives.md)**
+
 7. [Telling drives apart](docs/part3-drives.md#7-telling-drives-apart): signatures, greetings, sides, ROM checksums inside the drive
 8. [Disk layouts](docs/part3-drives.md#8-disk-layouts): BAM, directory, files, REL files
 9. [The DOS from the inside](docs/part3-drives.md#9-the-dos-from-the-inside): job queues and the routines a program can call
 
 **[Part 4: Doing it fast](docs/part4-fast.md)**
+
 10. [How the fast programs work in general](docs/part4-fast.md#10-how-the-fast-programs-work-in-general)
 11. [Reading](docs/part4-fast.md#11-reading)
 12. [Writing](docs/part4-fast.md#12-writing)
@@ -37,15 +41,18 @@ It does not contain Commodore's ROM code. Routines are named by their address an
 15. [The program listings](docs/part4-fast.md#15-the-program-listings)
 
 **[Part 5: When things go wrong](docs/part5-failures.md)**
+
 16. [Failures and recovery](docs/part5-failures.md#16-failures-and-recovery)
 17. [OpenCBM's known bugs and how they were solved](docs/part5-failures.md#17-opencbms-known-bugs-and-how-they-were-solved)
 
 **[Part 6: Building on this](docs/part6-building.md)**
+
 18. [What an adapter must do](docs/part6-building.md#18-what-an-adapter-must-do)
 19. [Notes for programs on the Commodore itself](docs/part6-building.md#19-notes-for-programs-on-the-commodore-itself)
 20. [Testing](docs/part6-building.md#20-testing)
 
 **[Appendices](docs/appendices.md)**
+
 - [A. Measured timings](docs/appendices.md#a-measured-timings)
 - [B. ROM checksums](docs/appendices.md#b-rom-checksums)
 - [C. Error numbers](docs/appendices.md#c-error-numbers)
